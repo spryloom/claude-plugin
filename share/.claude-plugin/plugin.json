@@ -1,7 +1,7 @@
 {
   "name": "spryloom",
-  "version": "0.3.3",
-  "description": "Build an app or page with Claude and share it with your team: Spryloom runs it at a private address behind sign-in, with a database, scheduled jobs and email when it needs them.",
+  "version": "0.4.0",
+  "description": "Share what you make with Claude, and get feedback on it. Publish an app or page your team opens behind sign-in, or send a plan, PDF or page for review: one link holds every version, comment and answer.",
   "author": {
     "name": "Spryloom",
     "email": "hello@spryloom.com",
@@ -25,6 +25,8 @@
     "sign-in",
     "database",
     "scheduled-jobs",
+    "review",
+    "feedback",
     "mcp"
   ]
 }

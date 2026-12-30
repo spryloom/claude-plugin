@@ -4,7 +4,7 @@
       "type": "http",
       "url": "https://app.spryloom.com/mcp",
       "oauth": {
-        "scopes": "apps:read pages:publish apps:publish invites:write pages:data"
+        "scopes": "apps:read pages:publish apps:publish invites:write pages:data reviews"
       }
     }
   }
