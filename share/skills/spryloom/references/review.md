@@ -22,7 +22,7 @@ in, as below.
 4. **Follow it** with `publish_status` until it is live.
 5. **Invite the reviewers** with `invite`, using the addresses the user gave you.
 6. **Give the user the link**, and say what happens next: the reviewer signs in
-   from an email, selects words and comments, with nothing to install.
+   from an email, selects words and comments, all in the browser.
 
 ## When comments come back
 

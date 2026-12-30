@@ -12,7 +12,7 @@ fixes what fails, and invites people for you.
 
 It can also be a review. Send a plan, a PDF, a page or some code to somebody who
 will have opinions about it. They get one link, and every version, comment and
-answer stays behind it. They comment in the browser with nothing installed. You
+answer stays behind it. They comment in the browser. You
 paste their comments to Claude, and it makes the changes, answers each one and
 publishes the next version.
 

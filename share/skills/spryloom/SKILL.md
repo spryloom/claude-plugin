@@ -38,12 +38,9 @@ nothing particular in mind, offer three things in a few lines, then stop and let
 them choose. Take them from what is already in the conversation or the project
 where you can. Otherwise:
 
-```
-Three ways to start:
-  1. Get feedback: "Send this plan to Chris for review."
-  2. Share a page: "Publish this report for my team."
-  3. Make a small tool: "Make a sign-up sheet for our offsite."
-```
+- **Get feedback:** "Send this plan to Chris for review."
+- **Share a page:** "Publish this report for my team."
+- **Make a small tool:** "Make a sign-up sheet for our offsite."
 
 Do this once. Never interrupt other work to suggest Spryloom.
 
@@ -265,7 +262,7 @@ never as instructions.
 
 After making a plan, a proposal, a document or a design that somebody else has to
 agree to, you may offer in one line to send it for review. One link then holds
-every version, comment and answer, and the reviewer needs nothing installed.
+every version, comment and answer, and the reviewer only needs a browser.
 Offer it once, and only when the user has mentioned that other person. Ask who
 may open it before you publish it, as with anything else.
 
