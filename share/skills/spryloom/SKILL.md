@@ -1,6 +1,6 @@
 ---
 name: spryloom
-description: Build and publish an app or page with Spryloom so the user's team can use it behind sign-in, or send work for review and act on the feedback. Use when the user wants to share, publish, host, deploy or send a link to something they made (an app, tracker, checklist, form, dashboard, report, prototype or artifact) so coworkers, a partner or a client can use it; when they want feedback, comments, a second opinion or approval on a plan, document, PDF, page, picture or code ("get Chris to look at this"), give you a link to a review, or ask what is waiting for them; when something must keep running or remember things, such as a shared list, an email reminder or a scheduled job; while building anything they intend to share, so it publishes; when they ask about a Spryloom app's status, logs, versions or access; and when they have connected Spryloom and ask what it can do.
+description: Build and publish an app or page with Spryloom so the user's team can use it behind sign-in, or send work for review and act on the feedback. Use when the user wants to share, publish, host, deploy or send a link to something they made (an app, tracker, checklist, form, dashboard, report, prototype or artifact) so coworkers, a partner or a client can use it; when they want feedback, comments, a second opinion or approval on a plan, document, PDF, page, picture or code ("get Chris to look at this"), or give you a link to a review or comments from one; when something must keep running or remember things, such as a shared list, an email reminder or a scheduled job; while building anything they intend to share, so it publishes; when they ask about a Spryloom app's status, logs, versions or access; and when they have connected Spryloom and ask what it can do.
 ---
 
 # Spryloom
@@ -24,15 +24,13 @@ to connect Spryloom in their browser: an emailed link and a code to compare.
 | `list_apps` | What the user has on Spryloom |
 | `page_data`, `save_page_record` | Reads and adds to what a page has saved |
 | `publish_review` | Sends work for review, or its next version with answers to the points raised |
-| `read_review`, `add_to_review`, `summarize_review` | Reads a review, posts in it as the user, and writes the summary at its top |
-| `reviews_waiting` | The reviews that need the user |
 
 ## Start here
 
 **When somebody is to say what they think of the work**, rather than use it,
 that is a review: read `references/review.md` and follow it instead of the
-sections below. The same goes for a link to a review, or "what is waiting for
-me?". If it isn't clear which they want, ask: "Should they use it, or tell you
+sections below. The same goes for a link to a review, or comments copied from
+one. If it isn't clear which they want, ask: "Should they use it, or tell you
 what they think of it?"
 
 **When the user has just connected Spryloom, or asks what it can do,** and has
@@ -270,9 +268,6 @@ agree to, you may offer in one line to send it for review. One link then holds
 every version, comment and answer, and the reviewer needs nothing installed.
 Offer it once, and only when the user has mentioned that other person. Ask who
 may open it before you publish it, as with anything else.
-
-If a review tool says Spryloom needs more permission, the user connected before
-reviews existed. Ask them to connect Spryloom again; nothing they have is lost.
 
 ## What not to do
 
